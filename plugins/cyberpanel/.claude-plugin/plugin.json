@@ -1,0 +1,13 @@
+{
+  "name": "cyberpanel",
+  "description": "Administer, troubleshoot, and deploy to CyberPanel — the OpenLiteSpeed hosting control panel. Covers the cyberpanel CLI, the OpenLiteSpeed/lscpd service layer, and deploying Laravel or single-file PHP apps to a CyberPanel-managed VPS.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hassan AlDoy",
+    "url": "https://doy.tech"
+  },
+  "homepage": "https://doy.tech",
+  "repository": "https://github.com/aldoyh/claude-skills",
+  "license": "MIT",
+  "keywords": ["cyberpanel", "openlitespeed", "ols", "hosting", "vps", "laravel", "php", "deployment", "devops"]
+}
